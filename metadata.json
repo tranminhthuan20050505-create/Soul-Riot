@@ -1,0 +1,6 @@
+{
+  "name": "SOUL RIOT",
+  "description": "Premium modern e-commerce platform for SOUL RIOT, a luxury streetwear fashion brand featuring cinematic campaigns, dynamic collection browsing, shopping cart, interactive quick view, sizing filters, immediate checkout flow, and glowing hotlines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
